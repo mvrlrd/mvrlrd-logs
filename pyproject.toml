@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mvrlrd-logs"
+version = "0.1.0"
+description = "CLI утилита для просмотра и фильтрации plaintext логов"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "mvrlrd"}
+]
+keywords = ["logs", "cli", "filter", "tail"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Logging",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+logview = "mvrlrd_logs.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mvrlrd/mvrlrd-logs"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mvrlrd_logs*"]
